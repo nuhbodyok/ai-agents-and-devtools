@@ -15,6 +15,7 @@
 - **[Minimax Agent](https://agent.minimax.io/)** — Minimax AI agent builder
 - **[The Forge AI](https://theforgeai.com/)** — AI agent builder
 - **[MindPal](https://mindpal.space/tool/ai-agent-builder)** — AI agent builder
+- **[Agent QA](https://github.com/vostride/agent-qa)** — Natural-language web and mobile QA agent with persistent test memory, CLI, MCP, and coding-agent skills
 
 ## 🔧 No-Code AI Builders
 
